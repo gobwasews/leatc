@@ -1,6 +1,6 @@
-# hotate
+# happiness
 
-hotate（ほたて）は、Linux / MacOS / Windows で動作する縦書きエディタです。
+happiness（ほたて）は、Linux / MacOS / Windows で動作する縦書きエディタです。
 
 ![image](https://user-images.githubusercontent.com/57034105/186642350-91de5782-c506-412a-8e37-cfb1a4c1fad9.png)
 ![image_dark](https://user-images.githubusercontent.com/57034105/186642057-d5049f1d-523e-405f-89ae-c698497b613c.png)
