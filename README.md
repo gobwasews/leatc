@@ -1,4 +1,4 @@
-# VDSTAT
+# dojopaas
 
 happiness（ほたて）は、Linux / MacOS / Windows で動作する縦書きエディタです。
 
